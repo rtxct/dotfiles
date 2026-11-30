@@ -6,7 +6,7 @@ spawn-at-startup "wl-paste" "--type" "text" "--watch" "cliphist" "store"
 spawn-at-startup "wl-paste" "--type" "image" "--watch" "cliphist" "store"
 
 spawn-at-startup "awww-daemon"
-spawn-at-startup "awww" "img" "/home/YOUR_USER/.local/share/themes/wallpaper/background.jpg" "--transition-type" "center" "--transition-step" "30" "--transition-fps" "60"
+spawn-at-startup "awww" "img" "/home/rtxct/.local/share/themes/wallpaper/background.jpg" "--transition-type" "center" "--transition-step" "30" "--transition-fps" "60"
 
 screenshot-path "~/pictures/screenshots/screenshot_%Y-%m-%d_%H-%M-%S.png"
 
@@ -37,7 +37,7 @@ output "eDP-1" {
     scale 1
 
     transform "normal"
-    position x=1280 y=0
+    position x=0 y=0
 }
 
 output "DP-1" {
@@ -45,7 +45,7 @@ output "DP-1" {
     scale 1
 
     transform "normal"
-    position x=1280 y=0
+    position x=1920 y=0
 }
 
 layout {
@@ -215,6 +215,11 @@ binds {
     Mod+Escape allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
 
     Mod+Shift+E { quit; }
+}
+
+cursor {
+    xcursor-theme "Vimix-white-cursors"
+    xcursor-size 24
 }
 
 window-rule {
