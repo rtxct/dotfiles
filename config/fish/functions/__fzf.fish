@@ -1,2 +1,2 @@
-bind \cf fzf_file
-bind \cg fzf_dir
+bind \cg fzf_file
+bind \cf fzf_dir
