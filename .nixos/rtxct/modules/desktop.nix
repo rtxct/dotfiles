@@ -2,11 +2,18 @@
 {
   home.packages = with pkgs; [
     # Environment
-    inputs.zen-browser.packages."${pkgs.stdenv.hostPlatform.system}".default
+    (inputs.zen-browser.packages."${pkgs.stdenv.hostPlatform.system}".default.override {
+      extraPrefs = ''
+        lockPref("widget.use-xdg-desktop-portal.file-picker", 1);
+      '';
+    })
     inputs.strata.packages.${pkgs.stdenv.hostPlatform.system}.default
     kitty
     quickshell
     awww
+    imv
+    mpv
+    zathura
 
     # Dependencies
     pciutils

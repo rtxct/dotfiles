@@ -16,6 +16,7 @@
     ./modules/graphics.nix
     ./modules/pass-manager.nix
     ./modules/messaging.nix
+    ./modules/file-manager.nix
   ];
 
   programs.nix-ld = {

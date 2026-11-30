@@ -2,7 +2,9 @@
 
 {
   programs._1password.enable = true;
+
   services.gnome.gnome-keyring.enable = true;
+  security.pam.services.login.enableGnomeKeyring = true;
 
   programs._1password-gui = {
     enable = true;
@@ -25,7 +27,7 @@
 
   environment.etc."1password/custom_allowed_browsers" = {
     text = ''
-      .zen-wrapped
+      zen-beta
       vivaldi-bin
       wavebox
     '';
