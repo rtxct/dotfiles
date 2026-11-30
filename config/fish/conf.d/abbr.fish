@@ -4,6 +4,7 @@ if status is-interactive
 
     abbr --add cl clear
     abbr --add tl 'tail -500f'
+    abbr --add bl bluetoothctl
 
     abbr --add v vim
     abbr --add nv nvim
